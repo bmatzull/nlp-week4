@@ -1,0 +1,12 @@
+{
+  "n": 600,
+  "exact_match": 0.0,
+  "token_f1": 0.0007,
+  "subspan_match": 0.0,
+  "rouge_l": 0.0016,
+  "bert_score": 0.3242,
+  "faithfulness_nli": 0.025,
+  "bias_by_group": {
+    "unknown": 0.0007
+  }
+}

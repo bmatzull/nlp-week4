@@ -1,0 +1,14 @@
+{
+  "n": 200,
+  "exact_match": 0.0,
+  "token_f1": 0.0005,
+  "subspan_match": 0.0,
+  "rouge_l": 0.001,
+  "bert_score": 0.7676,
+  "faithfulness_nli": 0.0,
+  "bias_by_group": {
+    "maybe": 0.0006,
+    "no": 0.0,
+    "yes": 0.0006
+  }
+}
